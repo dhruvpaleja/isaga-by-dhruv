@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>isaga, made unmistakable: a concept by Dhruv Paleja</title>
+<meta name="description" content="One slide on why to hire me, and one part of isaga.ai that looks like every other AWS partner, made isaga's own. By Dhruv Paleja, for the Brand &amp; Content Marketer role.">
+<meta property="og:title" content="isaga, made unmistakable">
+<meta property="og:description" content="The slide you asked for, plus a new isaga.ai hero and a brand asset for LinkedIn. By Dhruv Paleja.">
+<meta property="og:image" content="og.png">
+<style>
+@font-face{font-family:"DM Sans";src:url(fonts/DMSans.ttf) format("truetype");font-weight:100 1000;font-display:swap}
+:root{--bg:#131518;--card:#1c1f23;--card2:#24282d;--line:#2e3136;--g:#52e079;--txt:#f3f5f6;--mute:#9aa1a9;--paper:#f4f1ea;--ink:#1d1d1b;--mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,Menlo,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.tag{display:inline-block;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+h1,h2,h3{font-family:var(--mono);letter-spacing:-.02em;line-height:1.12}
+h2{font-size:clamp(26px,3.6vw,38px);margin:10px 0 14px}
+.lede{color:var(--mute);font-size:17.5px;max-width:700px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav b{font-family:var(--mono);font-size:20px;font-weight:500}
+nav b i{font-style:normal;color:var(--g)}
+nav span{font-size:14px;color:var(--mute)}
+.intro{padding:56px 0 70px;border:0}
+.intro h1{font-size:clamp(32px,5vw,58px);max-width:900px}
+.intro h1 em{font-style:normal;color:var(--g)}
+.intro p{color:var(--mute);font-size:18px;max-width:690px;margin-top:18px}
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.toc a{font-family:var(--mono);font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:9px 14px;color:var(--txt)}
+.toc a:hover{border-color:var(--g)}
+/* slide */
+.slide{margin-top:34px;background:var(--paper);color:var(--ink);border-radius:14px;aspect-ratio:16/9;padding:clamp(22px,4.5vw,56px);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.slide .k{font-family:var(--mono);font-size:clamp(11px,1.3vw,14px);color:#6b6a63;display:flex;justify-content:space-between}
+.slide h3{font-size:clamp(20px,3vw,36px);margin:10px 0 0}
+.slide ol{list-style:none;display:grid;gap:clamp(8px,1.6vw,18px)}
+.slide li{display:grid;grid-template-columns:auto 1fr;gap:14px;font-size:clamp(13px,1.65vw,20px);line-height:1.38}
+.slide li b{font-family:var(--mono);font-size:clamp(13px,1.6vw,19px);background:var(--ink);color:var(--paper);border-radius:6px;padding:2px 8px;height:fit-content}
+.slide li strong{font-weight:700}
+/* before / after */
+.ba{display:grid;grid-template-columns:1fr;gap:18px;margin-top:34px}
+.shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
+.shot img{width:100%;display:block}
+.label{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:12px;background:#000c;border:1px solid var(--line);padding:5px 10px;border-radius:6px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.why div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:14.5px;color:var(--mute)}
+.why b{display:block;color:var(--txt);font-size:15.5px;margin-bottom:4px}
+/* new hero */
+.hero2{margin-top:30px;border:1px solid var(--g);border-radius:16px;overflow:hidden;background:radial-gradient(1200px 400px at 80% -10%,#1d3a27 0%,transparent 60%),var(--bg)}
+.hero2 .bar{display:flex;justify-content:space-between;align-items:center;padding:16px 26px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.hero2 .bar b{font-family:var(--mono);color:var(--txt);font-size:18px;font-weight:500}
+.hero2 .in{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;padding:48px 40px 44px;align-items:center}
+.clock{font-family:var(--mono);color:var(--g);font-size:15px;margin-bottom:14px}
+.clock::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--g);margin-right:9px;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.25}}
+.hero2 h3{font-size:clamp(28px,3.6vw,46px)}
+.hero2 p{color:var(--mute);font-size:17px;margin:16px 0 22px;max-width:520px}
+.cta{display:inline-block;font-family:var(--mono);font-size:14px;font-weight:600;background:var(--g);color:var(--bg);padding:12px 18px;border-radius:8px;text-decoration:none}
+.cta2{display:inline-block;font-family:var(--mono);font-size:14px;color:var(--txt);padding:12px 4px;margin-left:10px}
+.proof{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-family:var(--mono);font-size:12px;color:var(--mute)}
+.proof span::before{content:"✓ ";color:var(--g)}
+.bill{background:var(--paper);color:var(--ink);border-radius:6px;padding:22px 22px 58px;font-family:var(--mono);font-size:13.5px;position:relative;transform:rotate(1.2deg);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.bill::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:12px;background:linear-gradient(-45deg,transparent 6px,var(--paper) 0) 0 0/12px 12px repeat-x,linear-gradient(45deg,transparent 6px,var(--paper) 0) 0 0/12px 12px repeat-x}
+.bill h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;display:flex;justify-content:space-between;border-bottom:1px dashed #9a978e;padding-bottom:10px;margin-bottom:8px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dotted #c9c5ba}
+.row i{font-style:normal;color:#1f7a3d;font-size:12px;text-align:right}
+.row s{color:#8a877e}
+.stamp{position:absolute;right:18px;bottom:16px;border:2px solid #1f7a3d;color:#1f7a3d;font-weight:700;font-size:12px;padding:4px 8px;border-radius:4px;transform:rotate(-8deg);letter-spacing:.06em}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+/* linkedin */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.post{background:#fff;color:#1d1d1b;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.post .h{display:flex;gap:10px;align-items:center;padding:14px 16px 8px}
+.post .av{width:38px;height:38px;border-radius:8px;background:var(--bg);display:grid;place-items:center;color:var(--g);font-family:var(--mono);font-weight:700}
+.post .h b{font-size:14px;display:block}
+.post .h span{font-size:12px;color:#6b6b6b}
+.post p{font-size:13.5px;padding:0 16px 12px;color:#333}
+.card{margin:0 12px 14px;background:var(--paper);border:1px solid #e1ddd2;border-radius:6px;aspect-ratio:4/5;padding:18px;font-family:var(--mono);display:flex;flex-direction:column;justify-content:space-between}
+.card .t{font-size:12px;color:#6b6a63;display:flex;justify-content:space-between}
+.card .big{font-size:clamp(18px,1.9vw,23px);line-height:1.2;font-weight:700}
+.card .big em{font-style:normal;background:var(--g);padding:0 4px}
+.card .lines div{display:flex;justify-content:space-between;font-size:12px;border-bottom:1px dotted #c9c5ba;padding:5px 0}
+.card .foot{font-size:11.5px;display:flex;justify-content:space-between;color:#6b6a63}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.rules div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:14.5px;color:var(--mute)}
+.rules b{display:block;color:var(--txt);margin-bottom:4px;font-family:var(--mono);font-size:14px}
+/* me */
+.me .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.me p{color:#c9ced3;font-size:16.5px;margin-bottom:14px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-family:var(--mono);font-weight:600;text-decoration:none;font-size:14px;margin:6px 8px 0 0}
+.btn.p{background:var(--g);color:var(--bg)}
+.btn.g{border:1px solid var(--line)}
+.acc div{border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin-bottom:12px;background:var(--card)}
+.acc b{font-size:15.5px}
+.acc span{display:block;font-size:13.5px;color:var(--mute)}
+.acc .n{font-family:var(--mono);font-size:21px;color:var(--g);font-weight:700}
+footer{font-size:13px;color:var(--mute);padding:26px 0;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:900px){
+ .why,.posts,.rules{grid-template-columns:1fr}
+ .hero2 .in{grid-template-columns:1fr;padding:30px 22px}
+ .me .wrap{grid-template-columns:1fr}
+ .slide{aspect-ratio:auto}
+ .slide li{font-size:15px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>isaga<i>_</i>v2</b><span>a concept by Dhruv Paleja</span></div></nav>
+
+<header class="intro"><div class="wrap">
+ <span class="tag">For the Brand &amp; Content Marketer role</span>
+ <h1>Would someone know it's isaga <em>with the logo hidden?</em></h1>
+ <p>Your job post asked that question, plus two small tasks: one slide on why you should hire me, and one thing on your website that looks like every other AWS partner, made yours. Both are below.</p>
+ <div class="toc"><a href="#slide">01 · The slide</a><a href="#before">02 · The one thing</a><a href="#after">03 · Made yours</a><a href="#bill">04 · A brand asset</a></div>
+</div></header>
+
+<section id="slide"><div class="wrap">
+ <span class="tag">01 · The slide your job post asked for</span>
+ <h2>Why you should hire me, in three bullets.</h2>
+ <div class="slide">
+  <div class="k"><span>isaga · first marketing hire</span><span>Dhruv Paleja</span></div>
+  <h3>Why hire me</h3>
+  <ol>
+   <li><b>1</b><span><strong>I've grown brands people remember.</strong> I planned Reels and wrote hooks that took @singhtanisha15 from 20.5K to 57.5K followers and @ek.nayi.baat from 4.6K to 12.6K, in under three months.</span></li>
+   <li><b>2</b><span><strong>I've been the only marketer in the room.</strong> Nearly four years as Head of Communications at Go Shoonya, and co-founder of Soul Yatri, where I run content, community and YouTube.</span></li>
+   <li><b>3</b><span><strong>I make the assets myself.</strong> Video, pages like this one, SEO and ads. I'm studying B.Tech in AI, so I use AI every day, and I still do the thinking.</span></li>
+  </ol>
+  <div class="k"><span>chindhru@gmail.com · +91 90824 58016</span><span>can join immediately</span></div>
+ </div>
+</div></section>
+
+<section id="before"><div class="wrap">
+ <span class="tag">02 · The one thing that looks like every other AWS partner</span>
+ <h2>The first screen of isaga.ai.</h2>
+ <p class="lede">Hide the logo and this could be any of hundreds of AWS partners: the same two badges, a "Trusted Advisor" headline, a list of services. The best line on your site, "We educate. You decide. We don't sell.", is hidden on the About page.</p>
+ <div class="ba">
+  <div class="shot"><img src="img/before.jpg" alt="isaga.ai homepage hero as of 10 Dec 2026"><span class="label">isaga.ai today · 10 Dec 2026</span></div>
+ </div>
+ <div class="why">
+  <div><b>"Your Trusted Advisor"</b>Every partner says this, so a buyer forgets it the moment they close the tab.</div>
+  <div><b>Badges lead the page</b>AWS badges prove you're qualified. They can't make anyone remember you. Better to show them lower down.</div>
+  <div><b>The story is missing</b>Your job post opens with a CTO, a bill and a board meeting. The homepage doesn't.</div>
+ </div>
+</div></section>
+
+<section id="after"><div class="wrap">
+ <span class="tag">03 · Made yours</span>
+ <h2>Same page, opening with the moment buyers remember.</h2>
+ <p class="lede">The new hero tells the story from your job post, puts "we educate, you decide" up front, and makes the AWS bill the thing people picture when they think of isaga.</p>
+ <div class="hero2">
+  <div class="bar"><b>isaga</b><span class="mono">About · Trust · Services · Events · Blog</span></div>
+  <div class="in">
+   <div>
+    <div class="clock">11:04 pm</div>
+    <h3>Your AWS bill went up again. Nobody can tell you why.</h3>
+    <p>We read your bill line by line, explain every discount in plain words, and cut what you don't need. We educate. You decide. We don't sell.</p>
+    <a class="cta" href="https://isaga.ai/savings-calculator" target="_blank" rel="noopener">Read my bill →</a><a class="cta2" href="https://isaga.ai/#contact" target="_blank" rel="noopener">Talk to an engineer</a>
+    <div class="proof"><span>AWS Advanced Tier Partner</span><span>GenAI Emerging Partner of the Year 2025</span><span>ISO/IEC 27001</span></div>
+   </div>
+   <div class="bill" aria-label="Illustration of an AWS bill explained line by line">
+    <h4><span>AWS invoice</span><span>line by line</span></h4>
+    <div class="row"><span>EC2 · on-demand</span><i>could be on a Savings Plan</i></div>
+    <div class="row"><span>RDS · idle replica</span><i>no traffic for weeks?</i></div>
+    <div class="row"><span>NAT gateway</span><i>ask why this is here</i></div>
+    <div class="row"><span>Data transfer out</span><i>cache it</i></div>
+    <div class="row"><span>S3 · old snapshots</span><i>move to cold storage</i></div>
+    <div class="row"><s>Black-box quote</s><i>removed</i></div>
+    <span class="stamp">EXPLAINED BY ISAGA</span>
+   </div>
+  </div>
+ </div>
+ <p class="note">Concept only. The bill is an illustration with no real client data. The badges and award are the ones already on isaga.ai.</p>
+</div></section>
+
+<section id="bill"><div class="wrap">
+ <span class="tag">04 · A brand asset people recognise in one second</span>
+ <h2>The bill becomes isaga's look on LinkedIn.</h2>
+ <p class="lede">Each post is a receipt on cream paper with one line circled in green. Within a few weeks, a CTO should know a post is from isaga before seeing the name.</p>
+ <div class="posts">
+  <div class="post"><div class="h"><div class="av">is</div><div><b>isaga</b><span>Series · 11:04 pm</span></div></div><p>A real-world style story every week: one founder, one bill, one fix. Told in under 100 words.</p>
+   <div class="card"><div class="t"><span>11:04 pm</span><span>#01</span></div><div class="big">The bill went up. The traffic <em>didn't.</em></div><div class="lines"><div><span>What changed</span><span>one line</span></div><div><span>Who noticed</span><span>no one</span></div></div><div class="foot"><span>isaga</span><span>read the bill →</span></div></div></div>
+  <div class="post"><div class="h"><div class="av">is</div><div><b>isaga</b><span>Series · Line item of the week</span></div></div><p>One confusing AWS charge, explained like an engineer would explain it to a friend.</p>
+   <div class="card"><div class="t"><span>line item</span><span>#07</span></div><div class="big">NAT gateway: why are you <em>paying for this?</em></div><div class="lines"><div><span>What it is</span><span>2 lines</span></div><div><span>When you need it</span><span>1 line</span></div><div><span>When you don't</span><span>1 line</span></div></div><div class="foot"><span>isaga</span><span>we educate →</span></div></div></div>
+  <div class="post"><div class="h"><div class="av">is</div><div><b>isaga</b><span>Series · No black box</span></div></div><p>Every discount, shown openly: what it is, what it costs, and when to say no to it.</p>
+   <div class="card"><div class="t"><span>no black box</span><span>#03</span></div><div class="big">Savings Plans, <em>in plain words.</em></div><div class="lines"><div><span>You commit to</span><span>usage</span></div><div><span>You get</span><span>a lower rate</span></div><div><span>Say no if</span><span>usage swings</span></div></div><div class="foot"><span>isaga</span><span>you decide →</span></div></div></div>
+ </div>
+ <div class="rules">
+  <div><b>Same paper, every time</b>Cream receipt, mono type, one green mark. Nothing else needs a logo.</div>
+  <div><b>Same voice, every time</b>Short lines, plain words, a timestamp. Written by me, not pasted from AI.</div>
+  <div><b>Then the website</b>The homepage, the calculator and event decks pick up the same bill, so every channel looks like one brand.</div>
+ </div>
+</div></section>
+
+<section class="me"><div class="wrap">
+ <div>
+  <span class="tag">05 · Who made this</span>
+  <h2>Hi, I'm Dhruv.</h2>
+  <p>I write, design and edit: LinkedIn and Instagram content, short-form video in Premiere Pro, DaVinci Resolve and CapCut, and pages like this one. I'm Google Digital Marketing certified, I've done SEO hands-on for four years, and I'm studying B.Tech in AI at NMIMS.</p>
+  <p>I'm applying on your Keka page too. Remote from Mumbai, any hours, and I can join immediately.</p>
+  <a class="btn p" href="https://yatrimedia.com" target="_blank" rel="noopener">My portfolio</a><a class="btn g" href="https://www.linkedin.com/in/dhruvpaleja" target="_blank" rel="noopener">LinkedIn</a>
+ </div>
+ <div class="acc">
+  <div><b>@ek.nayi.baat</b><span>News · content strategy, hooks and edits</span><span class="n">4,598 → 12,624</span><span>7 Sep to 26 Nov 2026</span></div>
+  <div><b>@singhtanisha15</b><span>Beauty · planned Reels, wrote hooks and captions</span><span class="n">20,555 → 57,534</span><span>same window</span></div>
+  <span style="font-size:12px;color:var(--mute)">Public follower counts on the dates shown.</span>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>Made by Dhruv Paleja · chindhru@gmail.com</span><span>Unofficial concept. isaga, Nuclei and AWS marks belong to their owners.</span></div></footer>
+</body>
+</html>
